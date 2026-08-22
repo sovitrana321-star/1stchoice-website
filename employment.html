@@ -1,240 +1,171 @@
-<!DOCTYPE html><html lang="en" data-tsd-source="/src/routes/__root.tsx:113:5"><head data-tsd-source="/src/routes/__root.tsx:114:7"><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" href="/assets/logo-D2-0Pnvm.png"/><link rel="preload" as="image" href="/assets/hero-employment-zV7ayNYb.jpg"/><link rel="stylesheet" href="/assets/styles-BSSaKMrQ.css" data-precedence="default"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" data-precedence="default"/><title>Employment Support &amp; Courses | 1stChoice Connected Limited</title><meta name="author" content="1stChoice Connected Limited"/><meta name="description" content="Security and cleaning job support, SIA licence training guidance, and a 5-day security mentoring and soft skills programme for new entrants and licensed guards."/><meta property="og:title" content="Employment Support &amp; Courses | 1stChoice Connected Limited"/><meta property="og:description" content="Security and cleaning job support, SIA licence training guidance, and a 5-day security mentoring and soft skills programme for new entrants and licensed guards."/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><link rel="modulepreload" href="/assets/index-DCYTmqY0.js"/><link rel="modulepreload" href="/assets/employment-D6NVaIzv.js"/><link rel="modulepreload" href="/assets/SiteHeader-B4lsmYQQ.js"/><link rel="modulepreload" href="/assets/jobfair-BgeY4zvS.js"/><link rel="modulepreload" href="/assets/shield-check-DSUqoYl0.js"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="icon" type="image/png" href="/favicon.png"/>
-<style>
-	@font-face {
-		font-family: 'CameraPlainVariable';
-		src: url('https://cdn.gpteng.co/mcp-widgets/v1/fonts/CameraPlainVariable.woff2') format('woff2');
-		font-weight: 100 900;
-		font-style: normal;
-		font-display: swap;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employment Support & Apprenticeships | 1stChoice Connected Limited</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
 
-	#lovable-badge {
-		--badge-bg: #1b1b1b;
-		--badge-text: #c5c1b9;
-		--badge-text-hover: #dcdad5;
-		--badge-radius: 6px;
-		--badge-padding: 8px;
-		--badge-gap: 6px;
-		--badge-shadow: 
-			0 0 0 1px rgba(0, 0, 0, 0.88),
-			0 1px 0 0 rgba(0, 0, 0, 0.04),
-			0 2px 2px -1px rgba(0, 0, 0, 0.08),
-			0 4px 4px -2px rgba(0, 0, 0, 0.08),
-			0 8px 8px -4px rgba(0, 0, 0, 0.08),
-			0 16px 16px -8px rgba(0, 0, 0, 0.08);
-		--badge-transition-duration: 0.2s;
-		--badge-transition-easing: cubic-bezier(0.16, 1, 0.32, 1);
-		--focus-color: #575ECF;
-		--focus-offset: 2px;
-		--focus-width: 2px;
-		
-		position: fixed;
-		bottom: 12px;
-		right: 12px;
-		height: 24px;
-		display: flex;
-		align-items: center;
-		z-index: 1000000;
-		background-color: var(--badge-bg) !important;
-		color: var(--badge-text) !important;
-		border-radius: var(--badge-radius);
-		box-shadow: var(--badge-shadow) !important;
-		font-size: 12px;
-		font-family: CameraPlainVariable, "CameraPlainVariable Fallback", -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-		font-weight: 400 !important;
-		text-transform: none !important;
-		font-feature-settings: normal !important;
-		transform: translateZ(0);
-		will-change: transform, opacity;
-	}
+<!-- HEADER -->
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="brand">
+            <img src="assets/images/logo.png" alt="1stChoice Connected Limited Logo" class="brand-logo">
+            <div class="brand-text">
+                <span class="brand-title">1stChoice Connected Limited</span>
+                <span class="brand-subtitle">Employment Support & Apprenticeships</span>
+            </div>
+        </a>
 
-	#lovable-badge-cta {
-		display: flex;
-		align-items: center;
-		gap: var(--badge-gap);
-		padding: 0 var(--badge-padding);
-		height: 100%;
-		color: inherit;
-		text-decoration: none;
-		white-space: nowrap;
-		border-radius: var(--badge-radius) 0 0 var(--badge-radius);
-		transition: 
-			background-color var(--badge-transition-duration) ease,
-			color var(--badge-transition-duration) ease,
-			transform 0.1s ease;
-	}
+        <nav class="nav" id="nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="security.html" class="nav-link">Security</a>
+            <a href="cleaning.html" class="nav-link">Cleaning</a>
+            <a href="employment.html" class="nav-link active">Employment</a>
+            <a href="index.html#contact" class="nav-link">Contact</a>
+        </nav>
 
-	#lovable-badge-cta:hover {
-		background: rgba(255, 255, 255, 0.04);
-		color: var(--badge-text-hover);
-	}
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
 
-	#lovable-badge-cta:active {
-		transform: scale(0.98);
-	}
+<!-- HERO BANNER -->
+<section class="hero-banner fade-in" style="background-image: url('assets/images/bn4.jpg');">
+    <div class="hero-overlay"></div>
 
-	#lovable-badge-cta:focus {
-		outline: none;
-	}
+    <div class="hero-content">
+        <span class="hero-tagline">Career & document support</span>
 
-	#lovable-badge-cta:focus-visible {
-		outline: var(--focus-width) solid var(--focus-color);
-		outline-offset: var(--focus-offset);
-		z-index: 1;
-	}
+        <h1 class="hero-title">Employment Support & Apprenticeship Pathways</h1>
 
-	#lovable-badge-text {
-		line-height: 1;
-	}
+        <p class="hero-subtitle">Helping individuals build skills, improve their documents and progress into meaningful work.</p>
 
-	#lovable-badge-divider {
-		width: 1px;
-		height: 24px;
-		background-color: rgba(255, 255, 255, 0.04);
-		flex-shrink: 0;
-	}
+        <p class="hero-text">
+            We support people who are struggling to land interviews or are unsure how to present themselves professionally.
+            Our services help you stand out and feel confident when applying for jobs and apprenticeships.
+        </p>
 
-	#lovable-badge-close {
-		width: 24px;
-		height: 24px;
-		min-width: 24px;
-		min-height: 24px;
-		cursor: pointer;
-		background: none;
-		border: none;
-		padding: 0;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		border-radius: 0 var(--badge-radius) var(--badge-radius) 0;
-		flex-shrink: 0;
-		transition: 
-			background-color var(--badge-transition-duration) ease,
-			transform 0.1s ease;
-	}
+        <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">View Support Services</a>
+            <a href="https://wa.me/447305692969?text=Hello%20I%20would%20like%20to%20discuss%20employment%20support" target="_blank" class="btn btn-outline">Ask About Support</a>
+        </div>
+    </div>
+</section>
 
-	#lovable-badge-close:hover {
-		background: rgba(255, 255, 255, 0.04);
-	}
+<!-- EMPLOYMENT SERVICES -->
+<section class="section section-light" id="services">
+    <div class="container">
+        <h2 class="section-title">Career & Document Services</h2>
+        <p class="section-text">
+            Our employment support services focus on documents, confidence and progression. We help you present yourself
+            professionally and access opportunities that match your skills and goals.
+        </p>
 
-	#lovable-badge-close:active {
-		transform: scale(0.92);
-	}
+        <div class="cards-grid">
 
-	#lovable-badge-close:focus {
-		outline: none;
-	}
+            <div class="card card-service">
+                <h3>CV / Résumé Writing</h3>
+                <p>Professional, ATS-friendly CVs tailored to your industry and goals.</p>
+            </div>
 
-	#lovable-badge-close:focus-visible {
-		outline: var(--focus-width) solid var(--focus-color);
-		outline-offset: calc(var(--focus-offset) * -1);
-		z-index: 1;
-	}
+            <div class="card card-service">
+                <h3>Cover Letters</h3>
+                <p>Custom, job-specific cover letters written in a persuasive and professional tone.</p>
+            </div>
 
-	#lovable-badge-close svg path {
-		fill: var(--badge-text);
-		transition: fill var(--badge-transition-duration) ease;
-	}
+            <div class="card card-service">
+                <h3>Job Applications</h3>
+                <p>Guidance and support with online applications, including applying on your behalf.</p>
+            </div>
 
-	#lovable-badge-close:hover svg path {
-		fill: var(--badge-text-hover);
-	}
+            <div class="card card-service">
+                <h3>Reference & Request Letters</h3>
+                <p>Professionally worded reference letters and formal requests.</p>
+            </div>
 
-	@media (prefers-reduced-motion: reduce) {
-		#lovable-badge-cta,
-		#lovable-badge-close,
-		#lovable-badge-close svg path {
-			transition: none;
-		}
-		
-		#lovable-badge-cta:active,
-		#lovable-badge-close:active {
-			transform: none;
-		}
-	}
+            <div class="card card-service">
+                <h3>Interview Preparation</h3>
+                <p>Practice questions, confidence coaching and body language tips.</p>
+            </div>
 
-	@media (prefers-contrast: high) {
-		#lovable-badge {
-			--badge-bg: #000;
-			--badge-text: #fff;
-			--badge-text-hover: #fff;
-			border: 2px solid currentColor;
-		}
-		
-		#lovable-badge-cta:focus-visible,
-		#lovable-badge-close:focus-visible {
-			outline-width: 3px;
-		}
-	}
-</style>
-<meta name="twitter:title" content="Employment Support &amp;amp; Courses | 1stChoice Connected Limited"><meta name="twitter:description" content="Security and cleaning job support, SIA licence training guidance, and a 5-day security mentoring and soft skills programme for new entrants and licensed guards."><meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/47d919f745259d9c4d46436ddc83c7c2/id-preview-36d3228b--1f14ed28-38d9-4d81-8bef-b399523b86a4.lovable.app-1787440679821.png"><meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/47d919f745259d9c4d46436ddc83c7c2/id-preview-36d3228b--1f14ed28-38d9-4d81-8bef-b399523b86a4.lovable.app-1787440679821.png"></head><body data-tsd-source="/src/routes/__root.tsx:117:7"><!--$--><div class="min-h-screen bg-background" data-tsd-source="/src/routes/employment.tsx:64:5"><header class="sticky top-0 z-50 border-b transition-all duration-300 border-transparent bg-surface/70 backdrop-blur-md" data-tsd-source="/src/components/site/SiteHeader.tsx:32:5"><div class="container-page grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 py-3" data-tsd-source="/src/components/site/SiteHeader.tsx:39:7"><a data-tsd-source="/src/components/site/SiteHeader.tsx:40:9" href="/" class="group flex min-w-0 items-center gap-3"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-primary/5 ring-1 ring-primary/10 transition-transform duration-300 group-hover:scale-105" data-tsd-source="/src/components/site/SiteHeader.tsx:41:11"><img src="/assets/logo-D2-0Pnvm.png" alt="1stChoice Connected Limited Logo" width="512" height="512" class="h-9 w-9 object-contain" data-tsd-source="/src/components/site/SiteHeader.tsx:42:13"/></span><span class="flex min-w-0 flex-col" data-tsd-source="/src/components/site/SiteHeader.tsx:50:11"><span class="truncate text-[0.78rem] font-extrabold uppercase tracking-[0.1em] text-ink sm:text-sm" data-tsd-source="/src/components/site/SiteHeader.tsx:51:13">1stChoice Connected Limited</span><span class="truncate text-xs text-ink-soft" data-tsd-source="/src/components/site/SiteHeader.tsx:54:13">Employment Support &amp; Courses</span></span></a><div class="flex items-center gap-2" data-tsd-source="/src/components/site/SiteHeader.tsx:58:9"><nav class="hidden items-center gap-1 lg:flex" data-tsd-source="/src/components/site/SiteHeader.tsx:59:11"><a data-tsd-source="/src/components/site/SiteHeader.tsx:61:15" href="/" class="nav-pill ">Home</a><a data-tsd-source="/src/components/site/SiteHeader.tsx:61:15" href="/security" class="nav-pill ">Security</a><a data-tsd-source="/src/components/site/SiteHeader.tsx:61:15" href="/cleaning" class="nav-pill ">Cleaning</a><a data-tsd-source="/src/components/site/SiteHeader.tsx:61:15" class="nav-pill nav-pill-active active" href="/employment" data-status="active" aria-current="page">Employment</a><a href="/#contact" class="nav-pill" data-tsd-source="/src/components/site/SiteHeader.tsx:69:13">Contact</a></nav><button type="button" aria-label="Toggle navigation" aria-expanded="false" class="grid h-11 w-11 place-items-center rounded-xl border border-border bg-surface text-primary transition-colors hover:bg-secondary lg:hidden" data-tsd-source="/src/components/site/SiteHeader.tsx:74:11"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-5 w-5" aria-hidden="true" data-tsd-source="/src/components/site/SiteHeader.tsx:81:49"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div><div class="overflow-hidden border-t border-border bg-surface transition-[max-height,opacity] duration-300 lg:hidden max-h-0 opacity-0" data-tsd-source="/src/components/site/SiteHeader.tsx:86:7"><nav class="container-page flex flex-col gap-1 py-3" data-tsd-source="/src/components/site/SiteHeader.tsx:91:9"><a data-tsd-source="/src/components/site/SiteHeader.tsx:93:13" href="/" class="nav-pill text-left ">Home</a><a data-tsd-source="/src/components/site/SiteHeader.tsx:93:13" href="/security" class="nav-pill text-left ">Security</a><a data-tsd-source="/src/components/site/SiteHeader.tsx:93:13" href="/cleaning" class="nav-pill text-left ">Cleaning</a><a data-tsd-source="/src/components/site/SiteHeader.tsx:93:13" class="nav-pill text-left nav-pill-active active" href="/employment" data-status="active" aria-current="page">Employment</a><a href="/#contact" class="nav-pill text-left" data-tsd-source="/src/components/site/SiteHeader.tsx:102:11">Contact</a></nav></div></header><main data-tsd-source="/src/routes/employment.tsx:67:7"><section class="hero-frame" data-tsd-source="/src/components/site/Hero.tsx:19:5"><img src="/assets/hero-employment-zV7ayNYb.jpg" alt="" width="1920" height="1080" class="absolute inset-0 h-full w-full animate-zoom-slow object-cover" data-tsd-source="/src/components/site/Hero.tsx:20:7"/><div aria-hidden="true" class="absolute inset-0" style="background:var(--gradient-hero)" data-tsd-source="/src/components/site/Hero.tsx:27:7"></div><div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/55 to-primary/25" data-tsd-source="/src/components/site/Hero.tsx:32:7"></div><div aria-hidden="true" class="pointer-events-none absolute -right-16 top-1/4 h-72 w-72 rounded-full bg-accent/30 blur-3xl" data-tsd-source="/src/components/site/Hero.tsx:36:7"></div><div class="container-page relative flex min-h-[min(88svh,42rem)] flex-col justify-center py-20 md:py-28" data-tsd-source="/src/components/site/Hero.tsx:41:7"><div class="max-w-3xl" data-tsd-source="/src/components/site/Hero.tsx:42:9"><span class="eyebrow animate-fade-in rounded-full border border-white/25 bg-white/10 px-4 py-2 text-primary-foreground backdrop-blur-md" data-tsd-source="/src/components/site/Hero.tsx:43:11"><span class="h-1.5 w-1.5 rounded-full bg-accent" data-tsd-source="/src/components/site/Hero.tsx:44:13"></span>Career &amp; training support</span><h1 class="mt-6 animate-fade-up text-4xl font-extrabold leading-[1.05] text-primary-foreground sm:text-5xl lg:text-6xl" style="animation-delay:80ms" data-tsd-source="/src/components/site/Hero.tsx:48:11">Employment Support &amp; Courses</h1><p class="mt-5 animate-fade-up text-lg font-semibold leading-snug text-primary-foreground/95 sm:text-xl" style="animation-delay:160ms" data-tsd-source="/src/components/site/Hero.tsx:55:11">Helping people into stable work, licensed security roles and structured mentoring programmes.</p><p class="mt-4 max-w-2xl animate-fade-up text-base leading-relaxed text-primary-foreground/75" style="animation-delay:240ms" data-tsd-source="/src/components/site/Hero.tsx:62:11">We connect candidates with real job opportunities, SIA licence training providers and professional mentoring that builds confidence and readiness for the security and cleaning sectors.</p><div class="mt-9 flex animate-fade-up flex-wrap gap-3" style="animation-delay:320ms" data-tsd-source="/src/components/site/Hero.tsx:69:11"><a href="#services" class="btn-base btn-solid">View Support Services</a><a href="https://wa.me/447305692969?text=Hello%20I%20would%20like%20to%20discuss%20employment%20support%20and%20courses" target="_blank" rel="noreferrer" class="btn-base btn-ghost-light">Ask About Support</a></div></div></div><div aria-hidden="true" class="rule-divider absolute bottom-0 left-0" data-tsd-source="/src/components/site/Hero.tsx:78:7"></div></section><section id="services" class="relative py-20 md:py-24 bg-surface" data-tsd-source="/src/components/site/Section.tsx:16:5"><div class="container-page" data-tsd-source="/src/components/site/Section.tsx:20:7"><div data-visible="false" style="transition-delay:0ms" class="reveal mx-auto max-w-3xl text-center" data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="eyebrow text-accent" data-tsd-source="/src/components/site/Section.tsx:40:9"><span class="h-px w-8 bg-accent" data-tsd-source="/src/components/site/Section.tsx:41:11"></span>Support</span><h2 class="mt-3 text-3xl font-extrabold leading-tight text-ink sm:text-4xl" data-tsd-source="/src/components/site/Section.tsx:45:7">Employment &amp; Training Services</h2><div class="mt-4 space-y-4 text-base leading-relaxed text-ink-soft" data-tsd-source="/src/components/site/Section.tsx:47:9"><p data-tsd-source="/src/routes/employment.tsx:93:13">Our employment support services focus on real job pathways, licence training and professional mentoring. We help people prepare for and access stable roles in security and cleaning.</p></div></div><div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-tsd-source="/src/routes/employment.tsx:100:11"><div data-visible="false" style="transition-delay:0ms" class="reveal h-full" data-tsd-source="/src/components/site/Reveal.tsx:48:5"><div class="surface-card group relative flex h-full flex-col overflow-hidden p-7" data-tsd-source="/src/components/site/Section.tsx:66:7"><span aria-hidden="true" class="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-[image:var(--gradient-accent)] transition-transform duration-500 group-hover:scale-x-100" data-tsd-source="/src/components/site/Section.tsx:67:9"></span><span class="grid h-12 w-12 place-items-center rounded-xl bg-primary/6 text-primary ring-1 ring-primary/10 transition-all duration-500 group-hover:bg-accent group-hover:text-accent-foreground group-hover:ring-accent/30" data-tsd-source="/src/components/site/Section.tsx:71:9"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check h-6 w-6" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:72:11"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg></span><h3 class="mt-5 text-lg font-bold text-ink" data-tsd-source="/src/components/site/Section.tsx:74:9">Security &amp; Cleaning Job Support</h3><p class="mt-3 text-sm leading-relaxed text-ink-soft" data-tsd-source="/src/components/site/Section.tsx:75:9">We help people get jobs by connecting them with our partner contract companies. We support new entrants and experienced workers looking for stable roles.</p></div></div><div data-visible="false" style="transition-delay:70ms" class="reveal h-full" data-tsd-source="/src/components/site/Reveal.tsx:48:5"><div class="surface-card group relative flex h-full flex-col overflow-hidden p-7" data-tsd-source="/src/components/site/Section.tsx:66:7"><span aria-hidden="true" class="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-[image:var(--gradient-accent)] transition-transform duration-500 group-hover:scale-x-100" data-tsd-source="/src/components/site/Section.tsx:67:9"></span><span class="grid h-12 w-12 place-items-center rounded-xl bg-primary/6 text-primary ring-1 ring-primary/10 transition-all duration-500 group-hover:bg-accent group-hover:text-accent-foreground group-hover:ring-accent/30" data-tsd-source="/src/components/site/Section.tsx:71:9"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check h-6 w-6" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:72:11"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m9 12 2 2 4-4"></path></svg></span><h3 class="mt-5 text-lg font-bold text-ink" data-tsd-source="/src/components/site/Section.tsx:74:9">SIA Licence Training Support</h3><p class="mt-3 text-sm leading-relaxed text-ink-soft" data-tsd-source="/src/components/site/Section.tsx:75:9">We help people get their SIA badge by linking them with accredited SIA training providers. We guide new learners through the process of becoming licensed.</p></div></div><div data-visible="false" style="transition-delay:140ms" class="reveal h-full" data-tsd-source="/src/components/site/Reveal.tsx:48:5"><div class="surface-card group relative flex h-full flex-col overflow-hidden p-7" data-tsd-source="/src/components/site/Section.tsx:66:7"><span aria-hidden="true" class="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-[image:var(--gradient-accent)] transition-transform duration-500 group-hover:scale-x-100" data-tsd-source="/src/components/site/Section.tsx:67:9"></span><span class="grid h-12 w-12 place-items-center rounded-xl bg-primary/6 text-primary ring-1 ring-primary/10 transition-all duration-500 group-hover:bg-accent group-hover:text-accent-foreground group-hover:ring-accent/30" data-tsd-source="/src/components/site/Section.tsx:71:9"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap h-6 w-6" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:72:11"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></span><h3 class="mt-5 text-lg font-bold text-ink" data-tsd-source="/src/components/site/Section.tsx:74:9">RA Services – 5-Day Security Mentoring &amp; Soft Skills Programme</h3><p class="mt-3 text-sm leading-relaxed text-ink-soft" data-tsd-source="/src/components/site/Section.tsx:75:9">A dedicated course for new entrants and licensed guards. It complements SIA training and improves soft skills, communication, confidence, legal awareness, CCTV understanding and professionalism.</p></div></div></div></div><div aria-hidden="true" class="rule-divider absolute bottom-0 left-0" data-tsd-source="/src/components/site/Section.tsx:21:7"></div></section><section class="relative py-20 md:py-24 bg-surface-strong" data-tsd-source="/src/components/site/Section.tsx:16:5"><div class="container-page" data-tsd-source="/src/components/site/Section.tsx:20:7"><div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-16" data-tsd-source="/src/components/site/Section.tsx:141:5"><div data-visible="false" style="transition-delay:0ms" class="reveal-right lg:order-2" data-tsd-source="/src/components/site/Reveal.tsx:48:5"><div data-visible="false" style="transition-delay:0ms" class="reveal max-w-3xl" data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="eyebrow text-accent" data-tsd-source="/src/components/site/Section.tsx:40:9"><span class="h-px w-8 bg-accent" data-tsd-source="/src/components/site/Section.tsx:41:11"></span>Programme</span><h2 class="mt-3 text-3xl font-extrabold leading-tight text-ink sm:text-4xl" data-tsd-source="/src/components/site/Section.tsx:45:7">RA Services – 5-Day Security Mentoring &amp; Soft Skills Programme</h2><div class="mt-4 space-y-4 text-base leading-relaxed text-ink-soft" data-tsd-source="/src/components/site/Section.tsx:47:9"><p data-tsd-source="/src/routes/employment.tsx:113:15">This course is for new entrants (no badge yet) and licensed guards. It complements SIA training and improves soft skills, communication, confidence, legal awareness, CCTV understanding and professionalism.</p></div></div><ul class="mt-6 grid gap-3" data-tsd-source="/src/components/site/Section.tsx:114:5"><li data-visible="false" style="transition-delay:0ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="group flex items-start gap-3 rounded-xl border border-transparent bg-surface px-4 py-3 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-border" data-tsd-source="/src/components/site/Section.tsx:117:11"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110" data-tsd-source="/src/components/site/Section.tsx:118:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:119:15"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm font-medium leading-relaxed text-ink" data-tsd-source="/src/components/site/Section.tsx:121:13">Communication &amp; de-escalation</span></span></li><li data-visible="false" style="transition-delay:55ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="group flex items-start gap-3 rounded-xl border border-transparent bg-surface px-4 py-3 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-border" data-tsd-source="/src/components/site/Section.tsx:117:11"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110" data-tsd-source="/src/components/site/Section.tsx:118:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:119:15"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm font-medium leading-relaxed text-ink" data-tsd-source="/src/components/site/Section.tsx:121:13">Legal awareness (Martyn’s Law, GDPR, Use of Force, Public Order Act)</span></span></li><li data-visible="false" style="transition-delay:110ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="group flex items-start gap-3 rounded-xl border border-transparent bg-surface px-4 py-3 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-border" data-tsd-source="/src/components/site/Section.tsx:117:11"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110" data-tsd-source="/src/components/site/Section.tsx:118:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:119:15"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm font-medium leading-relaxed text-ink" data-tsd-source="/src/components/site/Section.tsx:121:13">CCTV soft skills &amp; incident recognition</span></span></li><li data-visible="false" style="transition-delay:165ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="group flex items-start gap-3 rounded-xl border border-transparent bg-surface px-4 py-3 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-border" data-tsd-source="/src/components/site/Section.tsx:117:11"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110" data-tsd-source="/src/components/site/Section.tsx:118:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:119:15"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm font-medium leading-relaxed text-ink" data-tsd-source="/src/components/site/Section.tsx:121:13">Professional conduct &amp; confidence building</span></span></li><li data-visible="false" style="transition-delay:220ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="group flex items-start gap-3 rounded-xl border border-transparent bg-surface px-4 py-3 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-border" data-tsd-source="/src/components/site/Section.tsx:117:11"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110" data-tsd-source="/src/components/site/Section.tsx:118:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:119:15"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm font-medium leading-relaxed text-ink" data-tsd-source="/src/components/site/Section.tsx:121:13">Scenario-based learning</span></span></li></ul><div class="mt-8" data-tsd-source="/src/routes/employment.tsx:128:13"><a href="https://wa.me/447305692969?text=Hello%20I%20would%20like%20to%20ask%20about%20the%20RA%20Services%205-day%20security%20mentoring%20and%20soft%20skills%20programme" target="_blank" rel="noreferrer" class="btn-base btn-solid" data-tsd-source="/src/routes/employment.tsx:129:15">Ask About This Course</a></div></div><div data-visible="false" style="transition-delay:0ms" class="reveal-left lg:order-1" data-tsd-source="/src/components/site/Reveal.tsx:48:5"><div class="media-tile" data-tsd-source="/src/components/site/Section.tsx:146:9"><img src="/assets/jobfair-OolvJmxE.jpg" alt="Security mentoring and training session" loading="lazy" width="1200" height="900" class="aspect-[4/3] w-full object-cover" data-tsd-source="/src/components/site/Section.tsx:147:11"/><span aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-t from-primary/35 to-transparent" data-tsd-source="/src/components/site/Section.tsx:155:11"></span></div></div></div></div><div aria-hidden="true" class="rule-divider absolute bottom-0 left-0" data-tsd-source="/src/components/site/Section.tsx:21:7"></div></section><section class="relative py-20 md:py-24 bg-surface" data-tsd-source="/src/components/site/Section.tsx:16:5"><div class="container-page" data-tsd-source="/src/components/site/Section.tsx:20:7"><div data-visible="false" style="transition-delay:0ms" class="reveal mx-auto max-w-3xl text-center" data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="eyebrow text-accent" data-tsd-source="/src/components/site/Section.tsx:40:9"><span class="h-px w-8 bg-accent" data-tsd-source="/src/components/site/Section.tsx:41:11"></span>Why us</span><h2 class="mt-3 text-3xl font-extrabold leading-tight text-ink sm:text-4xl" data-tsd-source="/src/components/site/Section.tsx:45:7">Why Choose Us?</h2><div class="mt-4 space-y-4 text-base leading-relaxed text-ink-soft" data-tsd-source="/src/components/site/Section.tsx:47:9"><p data-tsd-source="/src/routes/employment.tsx:143:13">We combine job connections, licence support and mentoring to give people a clear path into the security and cleaning industries.</p></div></div><div class="mx-auto mt-10 max-w-3xl" data-tsd-source="/src/routes/employment.tsx:149:11"><ul class="mt-6 grid gap-3" data-tsd-source="/src/components/site/Section.tsx:114:5"><li data-visible="false" style="transition-delay:0ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="group flex items-start gap-3 rounded-xl border border-transparent bg-surface px-4 py-3 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-border" data-tsd-source="/src/components/site/Section.tsx:117:11"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110" data-tsd-source="/src/components/site/Section.tsx:118:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:119:15"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm font-medium leading-relaxed text-ink" data-tsd-source="/src/components/site/Section.tsx:121:13">Real job pathways through partner companies</span></span></li><li data-visible="false" style="transition-delay:55ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="group flex items-start gap-3 rounded-xl border border-transparent bg-surface px-4 py-3 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-border" data-tsd-source="/src/components/site/Section.tsx:117:11"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110" data-tsd-source="/src/components/site/Section.tsx:118:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:119:15"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm font-medium leading-relaxed text-ink" data-tsd-source="/src/components/site/Section.tsx:121:13">SIA licence support for new learners</span></span></li><li data-visible="false" style="transition-delay:110ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="group flex items-start gap-3 rounded-xl border border-transparent bg-surface px-4 py-3 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-border" data-tsd-source="/src/components/site/Section.tsx:117:11"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110" data-tsd-source="/src/components/site/Section.tsx:118:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:119:15"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm font-medium leading-relaxed text-ink" data-tsd-source="/src/components/site/Section.tsx:121:13">Soft-skills training that complements SIA courses</span></span></li><li data-visible="false" style="transition-delay:165ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="group flex items-start gap-3 rounded-xl border border-transparent bg-surface px-4 py-3 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-border" data-tsd-source="/src/components/site/Section.tsx:117:11"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110" data-tsd-source="/src/components/site/Section.tsx:118:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:119:15"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm font-medium leading-relaxed text-ink" data-tsd-source="/src/components/site/Section.tsx:121:13">Professional mentoring</span></span></li><li data-visible="false" style="transition-delay:220ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="group flex items-start gap-3 rounded-xl border border-transparent bg-surface px-4 py-3 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-border" data-tsd-source="/src/components/site/Section.tsx:117:11"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110" data-tsd-source="/src/components/site/Section.tsx:118:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true" data-tsd-source="/src/components/site/Section.tsx:119:15"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm font-medium leading-relaxed text-ink" data-tsd-source="/src/components/site/Section.tsx:121:13">Industry connections</span></span></li></ul></div></div><div aria-hidden="true" class="rule-divider absolute bottom-0 left-0" data-tsd-source="/src/components/site/Section.tsx:21:7"></div></section><section class="relative py-20 md:py-24 bg-surface-strong" data-tsd-source="/src/components/site/Section.tsx:16:5"><div class="container-page" data-tsd-source="/src/components/site/Section.tsx:20:7"><div data-visible="false" style="transition-delay:0ms" class="reveal mx-auto max-w-3xl text-center" data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="eyebrow text-accent" data-tsd-source="/src/components/site/Section.tsx:40:9"><span class="h-px w-8 bg-accent" data-tsd-source="/src/components/site/Section.tsx:41:11"></span>Gallery</span><h2 class="mt-3 text-3xl font-extrabold leading-tight text-ink sm:text-4xl" data-tsd-source="/src/components/site/Section.tsx:45:7">Employment &amp; Training in Action</h2></div><div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-tsd-source="/src/components/site/Section.tsx:167:5"><div data-visible="false" style="transition-delay:0ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><div class="media-tile" data-tsd-source="/src/components/site/Section.tsx:170:11"><img src="/assets/gal-employment-1-BWdIUZTY.jpg" alt="" loading="lazy" width="1000" height="800" class="aspect-[5/4] w-full object-cover" data-tsd-source="/src/components/site/Section.tsx:171:13"/><span aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 hover:opacity-100" data-tsd-source="/src/components/site/Section.tsx:179:13"></span></div></div><div data-visible="false" style="transition-delay:90ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><div class="media-tile" data-tsd-source="/src/components/site/Section.tsx:170:11"><img src="/assets/gal-employment-2-vaAcqdU4.jpg" alt="" loading="lazy" width="1000" height="800" class="aspect-[5/4] w-full object-cover" data-tsd-source="/src/components/site/Section.tsx:171:13"/><span aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 hover:opacity-100" data-tsd-source="/src/components/site/Section.tsx:179:13"></span></div></div><div data-visible="false" style="transition-delay:180ms" class="reveal " data-tsd-source="/src/components/site/Reveal.tsx:48:5"><div class="media-tile" data-tsd-source="/src/components/site/Section.tsx:170:11"><img src="/assets/jobfair-OolvJmxE.jpg" alt="" loading="lazy" width="1000" height="800" class="aspect-[5/4] w-full object-cover" data-tsd-source="/src/components/site/Section.tsx:171:13"/><span aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 hover:opacity-100" data-tsd-source="/src/components/site/Section.tsx:179:13"></span></div></div></div></div><div aria-hidden="true" class="rule-divider absolute bottom-0 left-0" data-tsd-source="/src/components/site/Section.tsx:21:7"></div></section><section class="relative py-20 md:py-24 bg-surface" data-tsd-source="/src/components/site/Section.tsx:16:5"><div class="container-page" data-tsd-source="/src/components/site/Section.tsx:20:7"><div data-visible="false" style="transition-delay:0ms" class="reveal mx-auto max-w-3xl text-center" data-tsd-source="/src/components/site/Reveal.tsx:48:5"><span class="eyebrow text-accent" data-tsd-source="/src/components/site/Section.tsx:40:9"><span class="h-px w-8 bg-accent" data-tsd-source="/src/components/site/Section.tsx:41:11"></span>Get started</span><h2 class="mt-3 text-3xl font-extrabold leading-tight text-ink sm:text-4xl" data-tsd-source="/src/components/site/Section.tsx:45:7">Contact us for consultation</h2><div class="mt-4 space-y-4 text-base leading-relaxed text-ink-soft" data-tsd-source="/src/components/site/Section.tsx:47:9"><p data-tsd-source="/src/routes/employment.tsx:173:13">Speak to our team to discuss job opportunities, SIA training or the RA Services mentoring programme.</p></div></div><div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row" data-tsd-source="/src/routes/employment.tsx:179:11"><a href="https://wa.me/447305692969?text=Hello%20I%20would%20like%20to%20contact%20you%20for%20a%20consultation" target="_blank" rel="noreferrer" class="btn-base btn-solid" data-tsd-source="/src/routes/employment.tsx:180:13"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle h-5 w-5" aria-hidden="true" data-tsd-source="/src/routes/employment.tsx:186:15"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg>Contact us for consultation</a></div></div><div aria-hidden="true" class="rule-divider absolute bottom-0 left-0" data-tsd-source="/src/components/site/Section.tsx:21:7"></div></section></main><footer class="relative overflow-hidden bg-primary text-primary-foreground" data-tsd-source="/src/components/site/SiteFooter.tsx:24:5"><div aria-hidden="true" class="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-accent/25 blur-3xl" data-tsd-source="/src/components/site/SiteFooter.tsx:25:7"></div><div aria-hidden="true" class="pointer-events-none absolute -bottom-32 right-0 h-80 w-80 rounded-full bg-primary-soft/40 blur-3xl" data-tsd-source="/src/components/site/SiteFooter.tsx:29:7"></div><div class="container-page relative grid gap-10 py-14 md:grid-cols-[1.6fr_1fr]" data-tsd-source="/src/components/site/SiteFooter.tsx:34:7"><div data-tsd-source="/src/components/site/SiteFooter.tsx:35:9"><div class="flex items-center gap-3" data-tsd-source="/src/components/site/SiteFooter.tsx:36:11"><span class="grid h-12 w-12 place-items-center rounded-xl bg-white/10 ring-1 ring-white/20" data-tsd-source="/src/components/site/SiteFooter.tsx:37:13"><img src="/assets/logo-D2-0Pnvm.png" alt="1stChoice Connected Limited Logo" loading="lazy" width="512" height="512" class="h-9 w-9 object-contain brightness-0 invert" data-tsd-source="/src/components/site/SiteFooter.tsx:38:15"/></span><span class="text-sm font-extrabold uppercase tracking-[0.12em]" data-tsd-source="/src/components/site/SiteFooter.tsx:47:13">1stChoice Connected Limited</span></div><div class="mt-6 max-w-2xl text-sm leading-relaxed text-primary-foreground/75" data-tsd-source="/src/components/site/SiteFooter.tsx:52:11"><p><strong class="text-primary-foreground">1stChoice Connected Limited</strong> – Employment Support &amp; Courses</p><p class="mt-5">© 2026 1stChoice Connected Limited. All rights reserved.<br/>All website content, text, images and branding are protected under UK copyright law. Unauthorised copying, reproduction or distribution is prohibited.</p><p class="mt-5 text-xs text-primary-foreground/60">1stChoice Connected Limited is officially certified for IPSA and ISO standards.<br/>All trademarks and logos belong to their respective owners.</p></div></div><div class="md:justify-self-end" data-tsd-source="/src/components/site/SiteFooter.tsx:57:9"><h3 class="text-xs font-bold uppercase tracking-[0.18em] text-primary-foreground/60" data-tsd-source="/src/components/site/SiteFooter.tsx:58:11">Follow</h3><ul class="mt-4 space-y-2" data-tsd-source="/src/components/site/SiteFooter.tsx:61:11"><li data-tsd-source="/src/components/site/SiteFooter.tsx:63:15"><a href="https://www.instagram.com/1stchoiceconnected" target="_blank" rel="noreferrer" class="group inline-flex items-center gap-2 text-sm font-semibold text-primary-foreground/85 transition-colors hover:text-primary-foreground" data-tsd-source="/src/components/site/SiteFooter.tsx:64:17"><span class="h-px w-4 bg-accent transition-all duration-300 group-hover:w-8" data-tsd-source="/src/components/site/SiteFooter.tsx:70:19"></span>Instagram</a></li><li data-tsd-source="/src/components/site/SiteFooter.tsx:63:15"><a href="https://www.facebook.com/share/18r9tC6Mcq/?mibextid=wwXIfr" target="_blank" rel="noreferrer" class="group inline-flex items-center gap-2 text-sm font-semibold text-primary-foreground/85 transition-colors hover:text-primary-foreground" data-tsd-source="/src/components/site/SiteFooter.tsx:64:17"><span class="h-px w-4 bg-accent transition-all duration-300 group-hover:w-8" data-tsd-source="/src/components/site/SiteFooter.tsx:70:19"></span>Facebook</a></li><li data-tsd-source="/src/components/site/SiteFooter.tsx:63:15"><a href="https://wa.me/447305692969?text=Hello%20I%20would%20like%20to%20discuss%20employment%20support%20and%20courses" target="_blank" rel="noreferrer" class="group inline-flex items-center gap-2 text-sm font-semibold text-primary-foreground/85 transition-colors hover:text-primary-foreground" data-tsd-source="/src/components/site/SiteFooter.tsx:64:17"><span class="h-px w-4 bg-accent transition-all duration-300 group-hover:w-8" data-tsd-source="/src/components/site/SiteFooter.tsx:70:19"></span>WhatsApp</a></li><li data-tsd-source="/src/components/site/SiteFooter.tsx:63:15"><a href="https://www.linkedin.com/in/monir-s-8a2424201" target="_blank" rel="noreferrer" class="group inline-flex items-center gap-2 text-sm font-semibold text-primary-foreground/85 transition-colors hover:text-primary-foreground" data-tsd-source="/src/components/site/SiteFooter.tsx:64:17"><span class="h-px w-4 bg-accent transition-all duration-300 group-hover:w-8" data-tsd-source="/src/components/site/SiteFooter.tsx:70:19"></span>Monir on LinkedIn</a></li></ul></div></div></footer></div><script>(function(a,f){let l;try{l=JSON.parse(sessionStorage.getItem(a)||"{}")}catch{return}const n=l?.[f||history.state?.__TSR_key];let c=!1;for(const t in n){const e=n[t],o=e?.scrollX,s=e?.scrollY;if(Number.isFinite(o)&&Number.isFinite(s)){if(t==="window")scrollTo(o,s),c=!0;else if(t)try{const r=document.querySelector(t);r&&(r.scrollLeft=o,r.scrollTop=s)}catch{}}}if(c)return;const i=location.hash.slice(1);if(i){const t=history.state?.__hashScrollIntoViewOptions??!0;if(t){const e=document.getElementById(i);e&&e.scrollIntoView(t)}return}scrollTo(0,0)})("tsr-scroll-restoration-v1_3");document.currentScript.remove()</script><!--/$--><script class="$tsr" id="$tsr-stream-barrier">(self.$R=self.$R||{})["tsr"]=[];self.$_TSR={h(){this.hydrated=!0,this.c()},e(){this.streamEnded=!0,this.c()},c(){this.hydrated&&this.streamEnded&&(delete self.$_TSR,delete self.$R.tsr)},p(e){this.initialized?e():this.buffer.push(e)},buffer:[]};$_TSR.router=($R=>$R[0]={manifest:$R[1]={routes:$R[2]={__root__:$R[3]={preloads:$R[4]=["/assets/index-DCYTmqY0.js"],scripts:$R[5]=[$R[6]={attrs:$R[7]={type:"module",async:!0,src:"/assets/index-DCYTmqY0.js"}}]},"/employment":$R[8]={preloads:$R[9]=["/assets/employment-D6NVaIzv.js","/assets/SiteHeader-B4lsmYQQ.js","/assets/jobfair-BgeY4zvS.js","/assets/shield-check-DSUqoYl0.js"]}}},matches:$R[10]=[$R[11]={i:"__root__",u:1787441452548,s:"success",ssr:!0},$R[12]={i:"employmentemployment",u:1787441452548,s:"success",ssr:!0}],lastMatchId:"employmentemployment"})($R["tsr"]);$_TSR.e();document.currentScript.remove()</script><script type="module" async="" src="/assets/index-DCYTmqY0.js"></script>
-<aside
-	id="lovable-badge"
-	role="complementary"
-	dir="ltr"
-	lang="en"
-	aria-label="Edit with Lovable">
-	<a
-		id="lovable-badge-cta" 
-		target="_blank" 
-		href="https://lovable.dev/projects/lovp_32vsykwrg98g6stpg1barm3pgj?utm_source=lovable-badge"
-		rel="noopener nofollow"
-		aria-label="Edit with Lovable">
-		<span id="lovable-badge-text">Edit with</span>
-		<svg xmlns="http://www.w3.org/2000/svg" width="52" height="16" fill="none" viewBox="0 0 52 16">
-  <path fill="#FCFBF8" fill-rule="evenodd" d="M20.318 5.25c.643 0 1.206.14 1.69.418a2.81 2.81 0 0 1 1.118 1.191c.266.513.4 1.115.4 1.807s-.134 1.296-.4 1.812a2.81 2.81 0 0 1-1.118 1.193c-.484.278-1.047.418-1.69.418s-1.208-.14-1.695-.418a2.85 2.85 0 0 1-1.125-1.193c-.262-.516-.393-1.12-.393-1.812s.131-1.294.393-1.807a2.848 2.848 0 0 1 1.125-1.191c.487-.279 1.052-.418 1.695-.418Zm0 1.425c-.27 0-.504.076-.7.228-.193.147-.34.37-.443.67-.102.295-.153.66-.153 1.093 0 .435.05.801.153 1.1.102.3.25.524.443.676.196.147.43.22.7.22.27 0 .502-.073.694-.22.193-.152.341-.375.443-.67.103-.299.153-.667.153-1.106 0-.65-.112-1.145-.337-1.481a1.08 1.08 0 0 0-.953-.51ZM32.7 5.25c.61 0 1.127.1 1.549.3.422.197.74.48.953.849.217.368.325.809.325 1.32v2.704c0 .29.02.562.062.812.044.245.108.4.19.466V12h-1.935a5.895 5.895 0 0 1-.105-.684 7.745 7.745 0 0 1-.02-.228 2.293 2.293 0 0 1-.151.203c-.205.242-.47.437-.793.584-.32.143-.685.215-1.094.215-.406 0-.77-.08-1.094-.24a1.845 1.845 0 0 1-.756-.682 1.984 1.984 0 0 1-.27-1.045c0-.606.178-1.069.535-1.388.356-.324.87-.534 1.542-.633l1.125-.16c.225-.032.403-.074.534-.123a.622.622 0 0 0 .288-.196.549.549 0 0 0 .093-.327.65.65 0 0 0-.11-.367.702.702 0 0 0-.32-.27c-.14-.07-.31-.105-.51-.105-.32 0-.576.083-.768.251-.193.164-.298.39-.314.676h-1.923c.016-.434.147-.82.393-1.155.25-.34.596-.604 1.039-.792.442-.189.954-.283 1.535-.283Zm.99 3.498a.98.98 0 0 1-.215.14 2.49 2.49 0 0 1-.584.178l-.473.092c-.315.061-.553.156-.713.283-.155.127-.233.305-.233.534 0 .23.084.412.252.547.168.135.383.203.645.203s.494-.058.694-.173c.201-.118.355-.282.461-.49.11-.21.166-.448.166-.714v-.6Zm4.526-2.375c.065-.125.138-.243.221-.349.197-.25.437-.44.719-.571.282-.135.6-.203.952-.203.528 0 .988.138 1.377.412.389.275.688.67.896 1.186.21.512.314 1.12.314 1.824 0 .7-.107 1.309-.32 1.825-.213.512-.518.906-.915 1.18-.393.275-.854.412-1.383.412-.352 0-.667-.062-.946-.184a1.832 1.832 0 0 1-.7-.554 2.2 2.2 0 0 1-.234-.383V12h-1.843V3h1.862v3.373Zm1.284.296c-.274 0-.51.085-.707.253-.192.163-.338.397-.436.7a3.376 3.376 0 0 0-.148 1.05c0 .406.05.759.148 1.058.098.299.243.53.436.694.197.164.433.246.707.246.279 0 .512-.082.7-.246.193-.164.336-.395.43-.694.099-.3.148-.652.148-1.058 0-.405-.05-.757-.147-1.056-.095-.299-.238-.53-.43-.694a1.015 1.015 0 0 0-.7-.253Zm9.416-1.419c.602 0 1.136.131 1.604.393.466.262.829.643 1.086 1.143.263.5.394 1.097.394 1.794 0 .25-.002.449-.006.596H47.51c.018.288.071.538.164.75a1.3 1.3 0 0 0 .491.596c.214.13.465.196.757.196.319 0 .583-.082.792-.246.209-.167.34-.403.393-.706h1.862a2.48 2.48 0 0 1-.485 1.235 2.54 2.54 0 0 1-1.051.805c-.439.188-.949.283-1.53.283-.655 0-1.225-.125-1.708-.375a2.672 2.672 0 0 1-1.13-1.143c-.267-.508-.4-1.137-.4-1.887 0-.712.14-1.327.418-1.843a2.86 2.86 0 0 1 1.155-1.186c.491-.27 1.051-.405 1.678-.405Zm-.044 1.345c-.274 0-.516.068-.725.203a1.29 1.29 0 0 0-.479.59 2.045 2.045 0 0 0-.132.498h2.562a1.873 1.873 0 0 0-.138-.602 1.061 1.061 0 0 0-.418-.516 1.243 1.243 0 0 0-.67-.173Z" clip-rule="evenodd"/>
-  <path fill="#FCFBF8" d="m26.605 9.995 1.342-4.566h1.924L27.628 12h-2.07l-2.33-6.57h1.98l1.397 4.565Zm-13.013.143h2.256c1.632 0 1.421 1.837 1.418 1.861h-5.603V3h1.93v7.138Zm31.516 1.861h-1.862V3h1.862v8.999Z"/>
-  <path fill="url(#a)" fill-rule="evenodd" d="M2.7 3c1.492 0 2.7 1.192 2.7 2.663v1.012h.9c1.49 0 2.7 1.192 2.7 2.662S7.791 12 6.3 12H0V5.663C0 4.193 1.209 3 2.7 3Z" clip-rule="evenodd"/>
-  <defs>
-    <radialGradient id="a" cx="0" cy="0" r="1" gradientTransform="matrix(-1.54236 7.07838 -10.231 -2.15602 4.627 5.022)" gradientUnits="userSpaceOnUse">
-      <stop offset=".106" stop-color="#FE7B02"/>
-      <stop offset=".394" stop-color="#FE3F21"/>
-      <stop offset=".608" stop-color="#F858BC"/>
-      <stop offset=".929" stop-color="#575ECF"/>
-    </radialGradient>
-  </defs>
-</svg>
+            <div class="card card-service">
+                <h3>Job Fair & Event Support</h3>
+                <p>Support at job fairs and events, connecting candidates to opportunities.</p>
+            </div>
 
+        </div>
+    </div>
+</section>
 
-	</a>
-	
-	<span id="lovable-badge-divider" aria-hidden="true"></span>
-	
-	<button 
-		id="lovable-badge-close"
-		aria-label="Dismiss"
-		title="Dismiss"
-		type="button">
-		<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" aria-hidden="true">
-			<path d="M10.646 4.646a.5.5 0 1 1 .707.708L8.707 8l2.646 2.646a.5.5 0 1 1-.707.707L8 8.707l-2.646 2.646a.5.5 0 1 1-.708-.707L7.293 8 4.646 5.354a.5.5 0 1 1 .708-.708L8 7.293l2.646-2.647Z"/>
-		</svg>
-	</button>
-</aside>
-<script>
-	// Don't show the lovable-badge if the page is in an iframe or if it's being rendered by puppeteer (screenshot service)
-	if (window.self !== window.top || navigator.userAgent.includes('puppeteer')) {
-		var badge = document.getElementById('lovable-badge');
-		if (badge) {
-			badge.style.display = 'none';
-		}
-	}
+<!-- APPRENTICESHIP PATHWAYS -->
+<section class="section section-soft">
+    <div class="container banner-block">
+        <div class="banner-text">
+            <h2 class="section-title">Apprenticeship Pathways</h2>
 
-	// Add click event listener to close button with animation
-	var closeButton = document.getElementById('lovable-badge-close');
-	if (closeButton) {
-		closeButton.addEventListener('click', function(event) {
-			event.preventDefault();
-			event.stopPropagation();
-			var badge = document.getElementById('lovable-badge');
-			if (badge) {
-				badge.classList.add('closing');
-				setTimeout(function() {
-					if (badge) {
-						badge.style.display = 'none';
-					}
-				}, 240);
-			}
-		});
-	}
-</script>
-<script src="https://cdn.gpteng.co/lovable.js" type="module"></script></body></html>
+            <p class="section-text">
+                We act as a bridge between candidates and training providers, helping people access structured apprenticeship
+                routes while they work and earn.
+            </p>
+
+            <ul class="check-list">
+                <li>Business Administration</li>
+                <li>Customer Service</li>
+                <li>Digital Support & IT-related roles</li>
+                <li>Cleaning & Hygiene</li>
+                <li>Recruitment & Employability Support</li>
+                <li>Team Leading & Operations Support</li>
+            </ul>
+        </div>
+
+        <div class="banner-image">
+            <img src="assets/images/js.jpg" alt="Job fair and support session">
+        </div>
+    </div>
+</section>
+
+<!-- IMAGE BLOCKS ABOVE FOOTER -->
+<section class="section section-light">
+    <div class="container">
+        <h2 class="section-title">Employment Support in Action</h2>
+
+        <div class="image-blocks">
+            <img src="assets/images/js1.jpg" alt="">
+            <img src="assets/images/js2.jpg" alt="">
+            <img src="assets/images/js3.jpg" alt="">
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-inner">
+        <div>
+            <strong>1stChoice Connected Limited</strong> – Employment Support & Apprenticeships<br><br>
+            
+            © 2026 1stChoice Connected Limited. All rights reserved.<br>
+            All website content, text, images and branding are protected under UK copyright law.
+            Unauthorised copying, reproduction or distribution is prohibited.<br><br>
+
+             <small>
+                1stChoice Connected Limited is officially certified for IPSA and ISO standards.<br>
+                All trademarks and logos belong to their respective owners.
+            </small>
+        </div>
+
+        <div class="footer-links">
+            <a href="https://www.instagram.com/1stchoiceconnected" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/share/18r9tC6Mcq/?mibextid=wwXIfr" target="_blank">Facebook</a>
+            <a href="https://wa.me/447305692969?text=Hello%20I%20would%20like%20to%20discuss%20employment%20support" target="_blank">WhatsApp</a>
+            <a href="https://www.linkedin.com/in/monir-s-8a2424201" target="_blank">Monir on LinkedIn</a>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
